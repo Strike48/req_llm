@@ -4,6 +4,32 @@ title: "[Feature]: "
 labels: ["enhancement"]
 
 body:
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which product area does this affect? Required so every issue on S48_Universal_Eng has a Product set.
+      options:
+        - BlueTeam
+        - Customer Enablement
+        - Customer Support
+        - IT
+        - MSSP
+        - Prospector Studio
+        - PurpleTeam
+        - RedTeam
+        - StrikeHub
+        - SOC Audit
+        - OPS
+        - Logging
+        - Ergonomics
+        - On-Prem
+        - Risk-o-matic
+        - Alerting
+    validations:
+      required: true
+
   - type: dropdown
     id: feature_type
     attributes:
